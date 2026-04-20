@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Визитка</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e1e2f, #2c2c3e);
+            color: #ffffff;
+        }
+
+        .card {
+            background: #2a2a3d;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-top: 100px;
+        
+            margin-bottom: 20px;
+            line-height: 1.6;
+            color: #dcdcdc;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            margin: 8px 0;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #4a4aff;
+            color: white;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        button:hover {
+            background: #6a6aff;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+        <h1 id="main-title">Привет, я Александр!</h1>
+
+        <p id="description-text">
+            Меня зовут Александр. Я дизайнер и книжный червь 📚<br>
+            Выпускник Самарского университета (2026)<br>
+            Направление: издательское дело<br>
+            Профиль: дизайн медиапроектов
+        </p>
+
+        <!-- Картинка -->
+        <img id="my-image" src="https://i.pinimg.com/originals/c2/51/f2/c251f28798401233218e81058d5309b0.jpg">
+
+        <!-- Кнопки -->
+        <button id="change-title-btn">Поменять заголовок</button>
+        <button id="change-color-btn">Сделать текст синим</button>
+        <button id="toggle-text-btn">Спрятать текст</button>
+        <button id="change-image-btn">Сменить картинку</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
